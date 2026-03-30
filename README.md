@@ -98,20 +98,6 @@ ofcom_project/
 
 ---
 
-## How to Run
-
-### Step 1 — Validate and enrich the cleaned data
-```bash
-python3 clean_data.py
-```
-
-### Step 2 — Load into PostgreSQL
-Open `sql/00_setup_postgres.sql` in pgAdmin or psql, update the COPY file path to your local location, and run it.
-
-### Step 3 — Run the analyses
-Execute files `01` through `06` in order in pgAdmin or your SQL client.
-
----
 
 ## About
 
